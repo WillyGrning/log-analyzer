@@ -1,0 +1,10 @@
+﻿2024-01-15 10:30:15 INFO Application started
+2024-01-15 10:35:22 ERROR Database connection failed
+2024-01-15 10:40:05 WARNING High memory usage detected
+2024-01-15 10:45:18 ERROR File not found: config.json
+2024-01-15 10:50:33 INFO Request processed successfully
+2024-01-15 10:55:47 ERROR Timeout connecting to external service
+2024-01-15 11:00:12 INFO User login successful
+2024-01-15 11:05:28 WARNING Disk space running low
+2024-01-15 11:10:42 ERROR Invalid input from user
+2024-01-15 11:15:57 INFO Backup completed

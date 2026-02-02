@@ -1,0 +1,10 @@
+﻿2024-01-15 09:15:00 INFO System boot
+2024-01-15 09:20:15 WARNING CPU temperature above threshold
+2024-01-15 09:25:30 ERROR Network interface down
+2024-01-15 09:30:45 INFO System update available
+2024-01-15 09:35:00 ERROR Disk read failure on sda1
+2024-01-15 09:40:15 WARNING Memory usage at 85%
+2024-01-15 09:45:30 INFO System check passed
+2024-01-15 09:50:45 ERROR Service httpd failed to start
+2024-01-15 09:55:00 INFO Firewall rules updated
+2024-01-15 10:00:15 ERROR Kernel panic detected
